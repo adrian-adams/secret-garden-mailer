@@ -1,0 +1,289 @@
+<mjml>
+    <mj-head>
+        <mj-attributes>
+            <!-- Breakpoint -->
+            <mj-breakpoint width="599px" />
+            <!-- Font -->
+            <mj-font 
+                name="Sansation" 
+                href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" 
+            />
+            <mj-class name="font-xlarge" font-size="32px" />
+            <mj-class name="font-large" font-size="24px" />
+            <mj-class name="font-medium" font-size="20px" />
+            <mj-class name="font-standard" font-size="16px" />
+            <mj-class name="font-small" font-size="12px" />
+            <!-- Colours -->
+            <mj-class name="sg-white" color="#ffffff" />
+            <mj-class name="sg-newspaper" color="#f4f3e7" />
+            <mj-class name="sg-country-cream" color="#f1eeda" />
+            <mj-class name="sg-white-wine" color="#eaecc6" />
+            <mj-class name="sg-pea-soup" color="#d4e3d3" />
+            <mj-class name="sg-dark-brunswick-green" color="#0f352e" />
+            <mj-class name="sg-lode-stone" color="#aaadb0" />
+            <mj-class name="sg-dark-charcoal" color="#333333" />
+            <mj-class name="sg-electric-black" color="#292929" />
+            <mj-class name="sg-black" color="#000000" />
+            <!-- Background Colours -->
+            <mj-class name="sg-bg-white" background-color="#ffffff" />
+            <mj-class name="sg-bg-newspaper" background-color="#f4f3e7" />
+            <mj-class name="sg-bg-country-cream" background-color="#f1eeda" />
+            <mj-class name="sg-bg-white-wine" background-color="#eaecc6" />
+            <mj-class name="sg-bg-pea-soup" background-color="#d4e3d3" />
+            <mj-class name="sg-bg-dark-brunswick-green" background-color="#0f352e" />
+            <mj-class name="sg-bg-lode-stone" background-color="#aaadb0" />
+            <mj-class name="sg-bg-dark-charcoal" background-color="#333333" />
+            <mj-class name="sg-bg-electric-black" background-color="#292929" />
+            <mj-class name="sg-bg-black" background-color="#000000" />
+            <!-- Borders -->
+            <mj-class name="sg-border-dark-brunswick-green" border="2px solid #0f352e" />
+            <!-- Padding -->
+            <mj-class name="p-4" padding="4px" />
+            <mj-class name="px-4" padding="0px 4px" />
+            <mj-class name="px-10" padding="0px 10px" />
+            <mj-class name="py-10" padding="10px 0px" />
+            <mj-class name="pb-default" padding-bottom="20px" />
+            <mj-class name="spacer-50" height="50px" />
+            <!-- Line Hieght -->
+            <mj-class name="lh-1.2" line-height="1.2" />
+            <!-- All -->
+            <mj-all padding="0" />
+            <!-- Accordion -->
+            <mj-accordion border="none" ></mj-accordion>
+            <mj-accordion-element 
+                icon-wrapped-url="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpxritai2eou07l4ag2xnf5k"
+                icon-unwrapped-url="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpxswb6h3p1n07l679jvmwgs"
+                icon-position="right" 
+                icon-width="24px" 
+                icon-height="24px"
+                background-color="#d4e3d3" 
+                border="1.5px solid #000"
+            ></mj-accordion-element>
+            <mj-accordion-title color="#0f352e" padding="0px 15px" />
+            <mj-accordion-text background-color="#fff" color="#292929" padding="15px" line-height="20px" />
+            <!-- Section -->
+            <mj-section padding-bottom="10px" ></mj-section>
+            <!-- Text -->
+            <mj-text padding="5px 0px 5px 0px" line-height="20px" />
+        </mj-attributes>
+        <mj-title>Secret Garden Promo</mj-title>
+    </mj-head>
+    <mj-body background-color="#fff" >
+        <!-- Header -->
+        <mj-wrapper>
+            <mj-section>
+                <mj-column>
+                    <mj-image 
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmlo42k6dfhse08mq1tropg00"
+                        href="https://secret-garden-clone.vercel.app/?utm_source=newsletter&utm_medium=email&utm_campaign=earth_month&utm_id=earth-month-0626&utm_term=plants%2Bmauris%2Bfaucibus%2Bsuper-pack&utm_content=brandheader"
+                        alt="Secret Garden"
+                        width="400px"
+                        padding="20px 125px 0px"
+                    />
+                </mj-column>
+            </mj-section>
+        </mj-wrapper>
+        <mj-wrapper padding-bottom="0" mj-class="sg-bg-white px-10">
+        <!-- Hero -->
+            <mj-hero 
+                mode="fixed-height"
+                height="400px"
+                background-height="400px"
+                background-width="400px"
+                background-url="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpwhnv6pdlc807mhm71qo10s"
+                padding-top="75px"
+            >
+            
+                <mj-text    
+                    align="center"
+                    container-background-color="#d4e3d3"
+                    padding="15px"
+                    font-weight="bold"
+                    line-height="1.2"
+                >
+                    <h1 mj-class="font-xlarge sg-black">
+                        Happy Earth Month!
+                    </h1>
+                </mj-text>
+                <mj-button
+                    href="https://secret-garden-clone.vercel.app/shop?utm_source=newsletter&utm_medium=email&utm_campaign=earth_month&utm_id=earth-month-0626&utm_term=plants%2Bmauris%2Bfaucibus%2Bsuper-pack&utm_content=hero"
+                    mj-class="sg-bg-pea-soup sg-border-dark-brunswick-green sg-dark-charcoal"
+                    font-weight="bold"
+                    align="center"
+                    vertical-align="bottom"
+                    padding-top="20px"
+                >
+                    View Store
+                </mj-button>
+            </mj-hero>
+        </mj-wrapper>
+        <!-- Content -->
+        <mj-wrapper mj-class="sg-bg-white px-10">
+            <!-- Intro Copy -->
+            <mj-section>
+                <mj-column>
+                    <mj-text 
+                        align="center">
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris rhoncus aenean vel elit. Tristique nulla aliquet enim tortor at auctor urna mauris commodo.
+                        </p>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <!-- Promos > 50% Off -->
+            <mj-section>
+                <mj-column>
+                    <mj-image 
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpwqijtykfvx07l66rl8ypeb" 
+                        alt="50% Off" 
+                    />
+                </mj-column>
+            </mj-section>
+            <!-- Promos > Products -->
+            <mj-section>
+                <mj-column mj-class="p-4">
+                    <mj-image 
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpx4v4grsz1u07mhpkmov6hy" 
+                        alt="Shop Now" 
+                        href="https://secret-garden-clone.vercel.app/shop?utm_source=newsletter&utm_medium=email&utm_campaign=earth_month&utm_id=earth-month-0626&utm_term=plants%2Bmauris%2Bfaucibus%2Bsuper-pack&utm_content=shopnowmauris"
+                        width="1200px"
+                    >
+                </mj-column>
+                <mj-column mj-class="p-4">
+                    <mj-image 
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpx4v4m9t7c307l6bw9pdk5d" 
+                        alt="Shop Now"
+                        href="https://secret-garden-clone.vercel.app/shop?utm_source=newsletter&utm_medium=email&utm_campaign=earth_month&utm_id=earth-month-0626&utm_term=plants%2Bmauris%2Bfaucibus%2Bsuper-pack&utm_content=shopnowfaucibus" 
+                        width="1200px"
+                    />
+                </mj-column>
+                <mj-column mj-class="p-4">
+                    <mj-image 
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmpx4v4j0sz2107mhxovbmx4b" 
+                        alt="Shop Now" 
+                        href="https://secret-garden-clone.vercel.app/shop?utm_source=newsletter&utm_medium=email&utm_campaign=earth_month&utm_id=earth-month-0626&utm_term=plants%2Bmauris%2Bfaucibus%2Bsuper-pack&utm_content=shopnowsuperpack"
+                        width="1200px"
+                    />
+                </mj-column>
+            </mj-section>
+            <!-- FAQ -->
+            <mj-section>
+                <mj-column padding="0px 20px">
+                    <mj-text padding="0">
+                        <h2>
+                            FAQs
+                        </h2>
+                    </mj-text>
+                    <mj-accordion>
+                        <!-- Accord #1 -->
+                        <mj-accordion-element>
+                            <mj-accordion-title>
+                                <h3>
+                                    Lorem ipsum dolor sit amet?
+                                </h3>
+                            </mj-accordion-title>
+                            <mj-accordion-text>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris rhoncus aenean vel elit. Tristique nulla aliquet enim tortor at auctor urna mauris commodo.
+                            </mj-accordion-text>
+                        </mj-accordion-element>
+                        <!-- Accord #2 -->
+                        <mj-accordion-element>
+                            <mj-accordion-title>
+                                <h3>
+                                    Lorem ipsum dolor sit amet?
+                                </h3>
+                            </mj-accordion-title>
+                            <mj-accordion-text>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris rhoncus aenean vel elit. Tristique nulla aliquet enim tortor at auctor urna mauris commodo.
+                            </mj-accordion-text>
+                        </mj-accordion-element>
+                        <!-- Accord #3 -->
+                        <mj-accordion-element>
+                            <mj-accordion-title>
+                                <h3>
+                                    Lorem ipsum dolor sit amet?
+                                </h3>
+                            </mj-accordion-title>
+                            <mj-accordion-text>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris rhoncus aenean vel elit. Tristique nulla aliquet enim tortor at auctor urna mauris commodo.
+                            </mj-accordion-text>
+                        </mj-accordion-element>
+                    </mj-accordion>
+                </mj-column>
+            </mj-section>
+            <!-- Copy -->
+            <mj-section>
+                <mj-column>
+                    <mj-text 
+                        align="center">
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit!
+                        </p>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+        </mj-wrapper>
+        <mj-section>
+            <mj-column>
+                <mj-divider width="75%" border-width="1px" border-style="solid" border-color="lightgrey" />
+            </mj-column>
+        </mj-section>
+        <!-- Footer -->
+        <mj-wrapper mj-class="sg-bg-dark-brunswick-green">
+            <!-- Text -->
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="sg-white px-10" align="center">
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris rhoncus aenean vel elit. Tristique nulla aliquet enim tortor at auctor urna mauris commodo.
+                        </p>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+            <!-- Socials -->
+            <mj-section mj-class="sg-bg-pea-soup" padding="20px 100px">
+                <mj-column padding-bottom="10px">
+                    <mj-image
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmlkw8gsz0tf707lassvxk6x4"
+                        href="#"
+                        alt="Twitter"
+                        width="30px"
+                    />
+                </mj-column>
+                <mj-column padding-bottom="10px">
+                    <mj-image
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmlkw6kme0s8h07lashw2cr5r"
+                        href="#"
+                        alt="Instagram"
+                        width="30px"
+                    />
+                </mj-column>
+                <mj-column padding-bottom="10px">
+                    <mj-image
+                        src="https://eu-west-2.graphassets.com/cmk70usra0h7o07mj3leebcq2/cmlkw9di70u7n08mqwze11e42"
+                        href="#"
+                        alt="Facebook"
+                        width="30px"
+                    />
+                </mj-column>
+            </mj-section>
+            <!-- User Options -->
+            <mj-section padding="10px 50px 15px">
+                <mj-column>
+                    <mj-text align="center" padding="5px">
+                        <a href="#" style="color: #fff;">
+                            Manage Preferences
+                        </a>
+                    </mj-text>
+                </mj-column>
+                <mj-column>
+                    <mj-text align="center" padding="5px">
+                        <a href="#" style="color: #fff;">
+                            Unsubscribe
+                        </a>
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+        </mj-wrapper>
+    </mj-body>
+</mjml>
